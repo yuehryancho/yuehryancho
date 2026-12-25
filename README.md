@@ -1,6 +1,6 @@
 ### Yueh (Ryan) Cho
 
-Assistant Professor, Bachelor Program of Biotechnology and Food and Nutrition & Institute of Biotechnology, National Taiwan University
+Assistant Professor, Bachelor Program of Biotechnology and Food Nutrition & Institute of Biotechnology, National Taiwan University
 
 **O**rganelle and **O**rganismic **P**rotein homeostasi**S** (OOPS)
 
